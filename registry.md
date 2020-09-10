@@ -9,6 +9,9 @@
 ## vault baseline
 
 - USDT: [`0x9BC2E5F9b741c854e7FA38161e3AB47fC0f3178C`](https://etherscan.io/address/0x9BC2E5F9b741c854e7FA38161e3AB47fC0f3178C)
+- USDC: [`0xe0da020d45f4ec6772281a58b34471a3b03c10c6`](https://etherscan.io/address/0xe0da020d45f4ec6772281a58b34471a3b03c10c6)
+- TUSD: [`0xD75BE1820D3D8AEcc6b60886666327b51cc29295`](https://etherscan.io/address/0xD75BE1820D3D8AEcc6b60886666327b51cc29295)
+- DAI: [`0x40b77a2f9E0A21b8424cd532fF25129eB648bA66`](https://etherscan.io/address/0x40b77a2f9E0A21b8424cd532fF25129eB648bA66)
 
 # strategies
 
