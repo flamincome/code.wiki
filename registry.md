@@ -24,3 +24,6 @@
 
 - singleton: [`0xfB81B1ece2C5f98949a4FB532e2E553d244528d9`](https://etherscan.io/address/0xfB81B1ece2C5f98949a4FB532e2E553d244528d9)
 
+## strategy none
+
+- swUSD: [`0xBc2aB698BD719f0E1A222089373b16A1DF372E71`](https://etherscan.io/address/0xBc2aB698BD719f0E1A222089373b16A1DF372E71)
