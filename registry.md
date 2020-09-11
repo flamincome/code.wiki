@@ -12,6 +12,7 @@
 - USDC: [`0xe0da020d45f4ec6772281a58b34471a3b03c10c6`](https://etherscan.io/address/0xe0da020d45f4ec6772281a58b34471a3b03c10c6)
 - TUSD: [`0xD75BE1820D3D8AEcc6b60886666327b51cc29295`](https://etherscan.io/address/0xD75BE1820D3D8AEcc6b60886666327b51cc29295)
 - DAI: [`0x40b77a2f9E0A21b8424cd532fF25129eB648bA66`](https://etherscan.io/address/0x40b77a2f9E0A21b8424cd532fF25129eB648bA66)
+- swUSD: [`0x2E5d55e4BF8ee14e17ed87B3aE3A82B7782E9d57`](https://etherscan.io/address/0x2E5d55e4BF8ee14e17ed87B3aE3A82B7782E9d57)
 
 # strategies
 
