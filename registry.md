@@ -19,3 +19,8 @@
 ## strategy usdt dforce
 
 - singleton: [`0x1c36e4B10768404Ea6E1AE4418AB0AFf2B68EE77`](https://etherscan.io/address/0x1c36e4B10768404Ea6E1AE4418AB0AFf2B68EE77)
+
+## strategy usdt swerve
+
+- singleton: [`0xfB81B1ece2C5f98949a4FB532e2E553d244528d9`](https://etherscan.io/address/0xfB81B1ece2C5f98949a4FB532e2E553d244528d9)
+
